@@ -1,10 +1,6 @@
-# Model 100 Leg
+# Battery Cover for TRS-80 Model 100 and Kyotronic KC-85
 
-![](M100_Leg.png)
+![](m100_kc85_battery_cover.top.png)
+![](m100_kc85_battery_cover.bottom.png)
 
-Leg to prop up a TRS-80 Model 100
-
-Print 2 and stick them in the 2 screw pockets on the bottom rear corners.
-
-Dimensions not yet verified.
-This is the initial draft version that hasn't been tested yet.
+I suggest not trying to print at home, use an SLS or MJF service.
