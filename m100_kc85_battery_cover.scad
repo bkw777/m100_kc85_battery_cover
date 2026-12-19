@@ -10,7 +10,7 @@ tab_thickness = 1.6;   // 0.1
 tab_width = 3;         // 0.1
 tab_depth = 4.7;       // 0.1
 tab_ext = 2.2;         // 0.1
-tab_sep = 54.8;        // 0.1
+tab_x = 27.4;          // 0.1
 
 hook_ext_depth = 9;    // 0.1
 hook_int_depth = 3;    // 0.1
@@ -24,7 +24,7 @@ latch_ext =   3.5;     // 0.1
 pad_width = 3;         // 0.1
 pad_depth = 4.9;       // 0.1
 pad_height = 0.2;      // 0.1
-pad_sep = 24;          // 0.1
+pad_x = 12;            // 0.1
 pad_y = 3.2;           // 0.1
 
 grip_width = 20;       // 0.1
@@ -115,7 +115,7 @@ difference () {
     // tabs
     translate([plate_width/2,plate_depth-tab_depth+tab_ext,plate_height-e])
       mirror_copy([1,0,0])
-        translate([(tab_sep-tab_width)/2,0,0])
+        translate([tab_x-tab_width/2,0,0])
           cube([tab_width,tab_depth,tab_thickness]);
 
     // latch
@@ -124,8 +124,9 @@ difference () {
 
     // pads
     translate([plate_width/2,plate_depth-pad_y,plate_height-e])
-      mirror_copy([1,0,0]) translate([pad_sep/2,0,0])
-        pad();
+      mirror_copy([1,0,0])
+        translate([pad_x,0,0])
+          pad();
 
   }
 
